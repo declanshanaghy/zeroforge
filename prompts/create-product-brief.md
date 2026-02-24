@@ -82,8 +82,7 @@ When customizing ZeroForge, replace these placeholders across all files:
 | `{{PROJECT_SLUG}}` | Kebab-case slug for file/dir names | vulcan-brownout |
 | `{{TEAM_DIR}}` | Path to the team directory | vulcan-brownout-team |
 | `{{PO_NAME}}` | Product Owner's name | Freya |
-| `{{ARCHITECT_NAME}}` | Architect's name | FiremanDecko |
-| `{{LEAD_DEV_NAME}}` | Lead Developer's name | ArsonWells |
+| `{{PRINCIPAL_NAME}}` | Principal Engineer's name | FiremanDecko |
 | `{{UX_NAME}}` | UX Designer's name | Luna |
 | `{{QA_NAME}}` | QA Tester's name | Loki |
 | `{{TARGET_USER}}` | Target user description | Home Assistant users |
